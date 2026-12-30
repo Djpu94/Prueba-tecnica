@@ -1,0 +1,6 @@
+# Dependencias, compilación y configuración local
+node_modules/
+dist/
+.env
+
+
